@@ -1,0 +1,40 @@
+/* Counter-only styles */
+
+.counter-card {
+  text-align: center;
+}
+
+.count {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.counter-buttons button {
+  min-width: 60px;    
+  padding: 10px 0;
+  text-align: center;
+}
+
+.counter-buttons button:hover {
+  background-color: #357abd;
+}
+
+.btn-secondary {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #6b7280;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #4b5563;
+}
