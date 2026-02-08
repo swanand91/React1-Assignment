@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import "../styles/ToDoNotes.css";
+import "../styles/TodoNotes.css";
 
 function ToDoNotes() {
   const navigate = useNavigate();
